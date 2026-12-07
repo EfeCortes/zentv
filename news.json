@@ -1,48 +1,8 @@
 [
   {
-    "title": "Feijóo se declara favorable a una coalición con la extrema derecha",
-    "source": "DW Español",
-    "date": "Sun, 6 Dec 2026 18:05:00 GMT"
-  },
-  {
-    "title": "Un niño de 12 años entre los tres menores acusados tras la muerte de un chef de Brooklyn por un brutal ataque en el metro",
-    "source": "CNN en Español",
-    "date": "Sun, 06 Dec 2026 01:25:00 GMT"
-  },
-  {
-    "title": "La gobernadora de Arkansas declaró el estado de emergencia tras el paso de un tornado por Siloam Springs",
-    "source": "CNN en Español",
-    "date": "Sun, 06 Dec 2026 18:04:00 GMT"
-  },
-  {
-    "title": "Por qué no hay una palabra que signifique \"por favor\" en los idiomas nórdicos",
-    "source": "BBC Mundo",
-    "date": "Sun, 06 Dec 2026 10:00:06 GMT"
-  },
-  {
-    "title": "El precio oculto de delegar en la máquina: ¿está la IA arruinando lo que sabemos hacer?",
-    "source": "El País América",
-    "date": "Sun, 06 Dec 2026 04:30:01 GMT"
-  },
-  {
-    "title": "Eisenkot anuncia que está preparado para formar gobierno en Israel y reemplazar a Netanyahu",
-    "source": "BBC Mundo",
-    "date": "Sun, 06 Dec 2026 20:15:44 GMT"
-  },
-  {
-    "title": "Nidal Hasan, autor del tiroteo de Fort Hood, murió en la primera ejecución militar en EE.UU. en 65 años. Cronología del caso",
-    "source": "CNN en Español",
-    "date": "Sun, 06 Dec 2026 14:10:00 GMT"
-  },
-  {
-    "title": "La conmovedora historia de cómo Ian Charleson interpretó a Hamlet sobre el escenario poco antes de morir de sida con 40 años",
-    "source": "BBC Mundo",
-    "date": "Sun, 06 Dec 2026 11:57:05 GMT"
-  },
-  {
-    "title": "“Franco está ahora sonriendo”: por qué el universo MAGA celebra la victoria conservadora en España con alabanzas al dictador",
-    "source": "El País América",
-    "date": "Sun, 06 Dec 2026 04:30:01 GMT"
+    "title": "Tornados azotan el sur de EEUU: hay tres estados bajo alerta y declaran estado de emergencia en Arkansas",
+    "source": "Univision",
+    "date": "Sun, 06 Dec 2026 22:52:53 GMT"
   },
   {
     "title": "EE.UU. derriba por error uno de sus propios cazas F-16 cerca de Ormuz",
@@ -50,89 +10,19 @@
     "date": "Mon, 7 Dec 2026 00:03:00 GMT"
   },
   {
-    "title": "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu",
+    "title": "Israel: Eisenkot anuncia que está preparado para formar gobierno y reemplazar a Netanyahu",
+    "source": "BBC",
+    "date": "Sun, 06 Dec 2026 22:35:41 GMT"
+  },
+  {
+    "title": "Más de 1.000 expulsados en cuatro meses: De la Espriella estrena su política migratoria con mano dura",
     "source": "El País América",
-    "date": "Sun, 06 Dec 2026 21:06:12 GMT"
+    "date": "Mon, 07 Dec 2026 09:30:00 GMT"
   },
   {
-    "title": "Israel mata a líder del brazo armado de Hamás en el norte de Gaza",
-    "source": "DW Español",
-    "date": "Sun, 6 Dec 2026 10:27:00 GMT"
-  },
-  {
-    "title": "La cultura de la memoria y la AfD: ¿fracasó Alemania?",
-    "source": "DW Español",
-    "date": "Sun, 6 Dec 2026 17:35:00 GMT"
-  },
-  {
-    "title": "Los datos satelitales que muestran la rapidez con la que se están hundiendo algunas ciudades de África",
-    "source": "BBC Mundo",
-    "date": "Sun, 06 Dec 2026 04:17:25 GMT"
-  },
-  {
-    "title": "El año estelar de Federico García Lorca",
-    "source": "El País América",
-    "date": "Sun, 06 Dec 2026 04:30:00 GMT"
-  },
-  {
-    "title": "Trump se distancia de Jensen Huang, luego de la audiencia en el Senado",
-    "source": "The New York Times",
-    "date": "Sat, 05 Dec 2026 05:02:04 GMT"
-  },
-  {
-    "title": "Un menor a cargo de una niñera murió tras quedar atrapado en un juego de cocina; ahora enfrenta una acusación por homicidio involuntario",
-    "source": "Univision",
-    "date": "Sun, 06 Dec 2026 05:10:44 GMT"
-  },
-  {
-    "title": "Ucrania ataca con drones planta química cercana a Moscú",
-    "source": "DW Español",
-    "date": "Sun, 6 Dec 2026 12:28:00 GMT"
-  },
-  {
-    "title": "Ejecutan a Nidal Hasan, el primer militar ajusticiado en EE.UU. con pelotón de fusilamiento desde la II Guerra Mundial",
-    "source": "BBC Mundo",
-    "date": "Sat, 05 Dec 2026 20:44:07 GMT"
-  },
-  {
-    "title": "Líbano: presidente llama al diálogo por protestas en favor de Hezbolá",
-    "source": "DW Español",
-    "date": "Sun, 6 Dec 2026 11:12:00 GMT"
-  },
-  {
-    "title": "El piloto canadiense que sobrevoló La Habana anunció que se mudará a Cuba para “enfrentar” al dictador Díaz-Canel",
-    "source": "Infobae",
-    "date": "Sun, 06 Dec 2026 16:14:00 GMT"
-  },
-  {
-    "title": "Schumer explicó por qué la reelección de Trump retrasó su retiro de la política",
+    "title": "Un niño de 12 años entre los tres menores acusados tras la muerte de un chef de Brooklyn por un brutal ataque en el metro",
     "source": "CNN en Español",
-    "date": "Sun, 06 Dec 2026 17:45:00 GMT"
-  },
-  {
-    "title": "Francia, Italia y España podrían reformar la UE, afirma Marine Le Pen",
-    "source": "DW Español",
-    "date": "Sun, 6 Dec 2026 20:52:00 GMT"
-  },
-  {
-    "title": "La recesión castiga otra vez a Argentina: “Hoy estamos en modo supervivencia”",
-    "source": "El País América",
-    "date": "Sun, 06 Dec 2026 04:30:01 GMT"
-  },
-  {
-    "title": "Una y otra vez: por qué Daniel Day-Lewis lleva poniéndose el mismo traje gris desde hace 30 años",
-    "source": "El País América",
-    "date": "Sun, 06 Dec 2026 04:30:00 GMT"
-  },
-  {
-    "title": "Video | La IA, una nueva herramienta para localizar a personas desaparecidas en México",
-    "source": "El País América",
-    "date": "Sun, 06 Dec 2026 09:30:00 GMT"
-  },
-  {
-    "title": "Soldado ucraniano pierde los ojos, las manos y parte del rostro por un dron",
-    "source": "El Nuevo Día",
-    "date": "Sun, 06 Dec 2026 17:08:00 GMT"
+    "date": "Sun, 06 Dec 2026 01:25:00 GMT"
   },
   {
     "title": "Al menos 80 personas han muerto en ataques contra aldeas en Nigeria",
@@ -140,29 +30,14 @@
     "date": "Sun, 6 Dec 2026 19:02:00 GMT"
   },
   {
-    "title": "Un limoncello envenenado mató a mi hija; dos años después, sigo luchando por la justicia",
-    "source": "BBC Mundo",
-    "date": "Sun, 06 Dec 2026 19:25:51 GMT"
+    "title": "Nidal Hasan, autor del tiroteo de Fort Hood, murió en la primera ejecución militar en EE.UU. en 65 años. Cronología del caso",
+    "source": "CNN en Español",
+    "date": "Sun, 06 Dec 2026 14:10:00 GMT"
   },
   {
-    "title": "Eisenkot anuncia que formará un \"gobierno de emergencia\" en minoría",
-    "source": "DW Español",
-    "date": "Sun, 6 Dec 2026 22:07:00 GMT"
-  },
-  {
-    "title": "Israel: Eisenkot anuncia que está preparado para formar gobierno y reemplazar a Netanyahu",
-    "source": "BBC",
-    "date": "Sun, 06 Dec 2026 22:35:41 GMT"
-  },
-  {
-    "title": "Qué es \"el niño que se ahoga\", uno de los experimentos mentales más influyentes de la filosofía contemporánea",
-    "source": "BBC Mundo",
-    "date": "Sat, 05 Dec 2026 11:30:32 GMT"
-  },
-  {
-    "title": "Washington advierte a Machado contra cambios en los acuerdos petroleros con Venezuela",
+    "title": "Sheinbaum mantiene un 68% de aprobación pese al desgaste de Morena",
     "source": "El País América",
-    "date": "Sun, 06 Dec 2026 20:14:24 GMT"
+    "date": "Mon, 07 Dec 2026 04:30:01 GMT"
   },
   {
     "title": "7 lecciones de Warren Buffett, el magnate que comenzó a invertir a los 11 años y se retiró con una fortuna de más de US$150 mil millones",
@@ -170,19 +45,109 @@
     "date": "Sun, 06 Dec 2026 10:55:27 GMT"
   },
   {
-    "title": "Irán permitirá a las mujeres conducir motocicletas, solo si usan hiyab",
-    "source": "BBC Mundo",
-    "date": "Sun, 06 Dec 2026 17:46:49 GMT"
+    "title": "Zelenski: Putin quiere destruir el centro financiero de Reino Unido",
+    "source": "DW Español",
+    "date": "Mon, 7 Dec 2026 09:19:00 GMT"
   },
   {
-    "title": "Pedro Lacour: “En el gobierno ajustador de Milei, sí hay plata para los espías”",
+    "title": "El modelo Florida: lo que Ron DeSantis quiere exportar al Partido Republicano",
     "source": "El País América",
-    "date": "Sun, 06 Dec 2026 09:30:00 GMT"
+    "date": "Mon, 07 Dec 2026 05:43:02 GMT"
   },
   {
-    "title": "David Benavidez ya no necesita pelear con Canelo, según sondeo de ESPN",
-    "source": "ESPN Deportes",
-    "date": "Sun, 06 Dec 2026 16:11:00 GMT"
+    "title": "La conmovedora historia de cómo Ian Charleson interpretó a Hamlet sobre el escenario poco antes de morir de sida con 40 años",
+    "source": "BBC Mundo",
+    "date": "Sun, 06 Dec 2026 11:57:05 GMT"
+  },
+  {
+    "title": "Cara Delevingne: “Nunca me he arrepentido  de haber consumido drogas. He aprendido a partir de los errores”",
+    "source": "El País América",
+    "date": "Mon, 07 Dec 2026 04:30:00 GMT"
+  },
+  {
+    "title": "El director de la CIA reconoció una reunión con altos funcionarios de la dictadura cubana: \"Podrían enfrentarse a una operación similar a la de Venezuela\"",
+    "source": "Clarin.com",
+    "date": "Sun, 06 Dec 2026 06:22:25 GMT"
+  },
+  {
+    "title": "Schumer explicó por qué la reelección de Trump retrasó su retiro de la política",
+    "source": "CNN en Español",
+    "date": "Sun, 06 Dec 2026 17:45:00 GMT"
+  },
+  {
+    "title": "Malasia confirma reanudación de búsqueda de vuelo desaparecido MH370",
+    "source": "DW Español",
+    "date": "Mon, 7 Dec 2026 08:50:00 GMT"
+  },
+  {
+    "title": "Eisenkot anuncia que está preparado para formar gobierno en Israel y reemplazar a Netanyahu",
+    "source": "BBC Mundo",
+    "date": "Sun, 06 Dec 2026 20:15:44 GMT"
+  },
+  {
+    "title": "Ventas de los grandes fabricantes de armas alcanzan niveles récord",
+    "source": "DW Español",
+    "date": "Mon, 7 Dec 2026 03:52:00 GMT"
+  },
+  {
+    "title": "Un caso sobre la prueba de ciudadanía medirá la influencia de Thomas y Alito en la Corte Suprema",
+    "source": "CNN en Español",
+    "date": "Sun, 06 Dec 2026 19:21:00 GMT"
+  },
+  {
+    "title": "Indignación y tristeza en Nueva York por la muerte de un chef chino golpeado por un grupo de adolescentes",
+    "source": "BBC Mundo",
+    "date": "Mon, 07 Dec 2026 01:19:43 GMT"
+  },
+  {
+    "title": "Francia, Italia y España podrían reformar la UE, afirma Marine Le Pen",
+    "source": "DW Español",
+    "date": "Sun, 6 Dec 2026 20:52:00 GMT"
+  },
+  {
+    "title": "¡Chivas es finalista! Empató con Rayados para enfrentar a Cruz Azul en el duelo por la gloria",
+    "source": "Mediotiempo",
+    "date": "Mon, 07 Dec 2026 04:21:00 GMT"
+  },
+  {
+    "title": "¿Ha fallado el yihadismo global, o el extremismo islámico simplemente está cambiando de forma?",
+    "source": "BBC Mundo",
+    "date": "Mon, 07 Dec 2026 04:43:16 GMT"
+  },
+  {
+    "title": "Secretario de Justicia de EE.UU. dice que no hay pruebas de que Huang o Nvidia hayan infringido las leyes",
+    "source": "CNN en Español",
+    "date": "Mon, 07 Dec 2026 01:22:00 GMT"
+  },
+  {
+    "title": "Australia investiga posible caso de ébola en persona llegada del Congo",
+    "source": "DW Español",
+    "date": "Mon, 7 Dec 2026 05:24:00 GMT"
+  },
+  {
+    "title": "El piloto que voló sobre Cuba está desaparecido tras estrellarse en Florida",
+    "source": "EL PAÍS",
+    "date": "Mon, 07 Dec 2026 01:17:13 GMT"
+  },
+  {
+    "title": "Los hutíes atacan emblemática torre de capital de Arabia Saudita",
+    "source": "DW Español",
+    "date": "Mon, 7 Dec 2026 01:47:00 GMT"
+  },
+  {
+    "title": "Cosas que les llegan a los cubanos del cielo y del mar",
+    "source": "El País América",
+    "date": "Mon, 07 Dec 2026 04:30:01 GMT"
+  },
+  {
+    "title": "Los datos satelitales que muestran la rapidez con la que se están hundiendo algunas ciudades de África",
+    "source": "BBC Mundo",
+    "date": "Sun, 06 Dec 2026 04:17:25 GMT"
+  },
+  {
+    "title": "Qué es \"el niño que se ahoga\", uno de los experimentos mentales más influyentes de la filosofía contemporánea",
+    "source": "BBC Mundo",
+    "date": "Sat, 05 Dec 2026 11:30:32 GMT"
   },
   {
     "title": "\"Del eco-turismo al ego-turismo\": el desplome de visitantes en Tulum y cómo este paraíso mexicano busca renovarse en plena crisis",
@@ -190,13 +155,48 @@
     "date": "Sun, 06 Dec 2026 16:04:06 GMT"
   },
   {
-    "title": "Irán asegura que cinco barcos petroleros se incendiaron en Ormuz",
-    "source": "DW Español",
-    "date": "Sun, 6 Dec 2026 14:37:00 GMT"
+    "title": "Aprender a caminar y a caerse: los amputados del terremoto en Venezuela se ponen de pie",
+    "source": "El País América",
+    "date": "Mon, 07 Dec 2026 05:36:52 GMT"
   },
   {
-    "title": "20 años de una guerra que aún desangra a México",
+    "title": "El legado de Michael Gardner: “En el alpinismo no se trata de tener éxito, sino de regresar a casa”",
     "source": "El País América",
-    "date": "Sun, 06 Dec 2026 04:30:01 GMT"
+    "date": "Mon, 07 Dec 2026 04:30:01 GMT"
+  },
+  {
+    "title": "Por qué no hay una palabra que signifique \"por favor\" en los idiomas nórdicos",
+    "source": "BBC Mundo",
+    "date": "Sun, 06 Dec 2026 10:00:06 GMT"
+  },
+  {
+    "title": "El calvario de una ludópata brasileña con deudas para 20 años: “Soy una muerta en vida”",
+    "source": "El País América",
+    "date": "Mon, 07 Dec 2026 04:30:01 GMT"
+  },
+  {
+    "title": "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu",
+    "source": "El País América",
+    "date": "Sun, 06 Dec 2026 21:06:12 GMT"
+  },
+  {
+    "title": "La ONU se asoma al vértigo de la ingobernabilidad",
+    "source": "El País América",
+    "date": "Mon, 07 Dec 2026 04:45:01 GMT"
+  },
+  {
+    "title": "Desaparece en los Everglades el piloto que sobrevoló La Habana",
+    "source": "DW Español",
+    "date": "Mon, 7 Dec 2026 05:12:00 GMT"
+  },
+  {
+    "title": "Eisenkot anuncia que formará un \"gobierno de emergencia\" en minoría",
+    "source": "DW Español",
+    "date": "Sun, 6 Dec 2026 22:07:00 GMT"
+  },
+  {
+    "title": "Un limoncello envenenado mató a mi hija; dos años después, sigo luchando por la justicia",
+    "source": "BBC Mundo",
+    "date": "Sun, 06 Dec 2026 19:25:51 GMT"
   }
 ]
